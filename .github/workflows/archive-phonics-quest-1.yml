@@ -1,0 +1,41 @@
+name: Archive Phonics Quest 1 audio
+on:
+  push:
+    paths:
+      - '.github/workflows/archive-phonics-quest-1.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate MP3 tracks
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess, urllib.request, concurrent.futures
+          books=json.loads(pathlib.Path('catalog.js').read_text().strip().removeprefix('window.BOOKS = ').removesuffix(';'))
+          book=next(b for b in books if b['id']=='phonics-quest-1')
+          tracks=[t for u in book['units'] for t in u['tracks']]
+          assert len(tracks)==60
+          def get(t):
+              p=pathlib.Path(t['local'])
+              p.parent.mkdir(parents=True, exist_ok=True)
+              urllib.request.urlretrieve(t['file'], p)
+              assert p.stat().st_size>1000
+              subprocess.run(['ffprobe','-v','error','-select_streams','a:0','-show_entries','stream=codec_name',str(p)],check=True,capture_output=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(get,tracks))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Phonics-Quest-1-60-MP3
+          path: audio/phonics-quest-1/
+      - name: Commit permanent MP3s
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/phonics-quest-1
+          git commit -m "Archive Phonics Quest 1 audio"
+          git pull --rebase
+          git push
