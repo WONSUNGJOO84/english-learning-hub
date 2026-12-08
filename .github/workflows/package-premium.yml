@@ -1,0 +1,91 @@
+name: Package Phonics Quest 3 premium audio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/package-premium.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify 60 existing MP3s
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > manifest.txt <<'EOF'
+          https://v3b.fal.media/files/b/0ab58cad/q99Y3q3D2BeFb9SOHYjYc_output.mp3 audio/phonics-quest-3/Unit_01/U01_T1.mp3 629072
+          https://v3b.fal.media/files/b/0ab58cad/AC33pSmw6IiEwM-R4YT2d_output.mp3 audio/phonics-quest-3/Unit_01/U01_T2.mp3 644537
+          https://v3b.fal.media/files/b/0ab58cad/nZpir06Yq_PooP-CO6hIc_output.mp3 audio/phonics-quest-3/Unit_01/U01_T3.mp3 442244
+          https://v3b.fal.media/files/b/0ab58cad/7VPzdsrawbkisKnvOUTA3_output.mp3 audio/phonics-quest-3/Unit_01/U01_T4.mp3 440990
+          https://v3b.fal.media/files/b/0ab58cb1/a8_T2gXN52xKIkAaG_Ogd_output.mp3 audio/phonics-quest-3/Unit_02/U02_T1.mp3 583097
+          https://v3b.fal.media/files/b/0ab58cb1/8jyb6cDtRFhD15o7pFZgi_output.mp3 audio/phonics-quest-3/Unit_02/U02_T2.mp3 647044
+          https://v3b.fal.media/files/b/0ab58cb1/YD6gKyBr6E1YzcpbzHE_O_output.mp3 audio/phonics-quest-3/Unit_02/U02_T3.mp3 424272
+          https://v3b.fal.media/files/b/0ab58cb1/SQfPNZHQyibwdGArYHCV8_output.mp3 audio/phonics-quest-3/Unit_02/U02_T4.mp3 429288
+          https://v3b.fal.media/files/b/0ab58cb1/F6ley6Ik7AG9PwTGnj5YI_output.mp3 audio/phonics-quest-3/Unit_03/U03_T1.mp3 597307
+          https://v3b.fal.media/files/b/0ab58cb1/_YVUZH1mrPOZAAIAM7eG__output.mp3 audio/phonics-quest-3/Unit_03/U03_T2.mp3 670032
+          https://v3b.fal.media/files/b/0ab58cb1/54NFYuk5pFUxJDPnnwx79_output.mp3 audio/phonics-quest-3/Unit_03/U03_T3.mp3 407554
+          https://v3b.fal.media/files/b/0ab58cb1/F8BnpWXcZWWA9R_6TZgm0_output.mp3 audio/phonics-quest-3/Unit_03/U03_T4.mp3 434721
+          https://v3b.fal.media/files/b/0ab58cb2/I0ImcFj6SoxpoI3CVriM8_output.mp3 audio/phonics-quest-3/Unit_04/U04_T1.mp3 673794
+          https://v3b.fal.media/files/b/0ab58cb2/JtT_EW8Toa3G5PLxPT0UZ_output.mp3 audio/phonics-quest-3/Unit_04/U04_T2.mp3 624057
+          https://v3b.fal.media/files/b/0ab58cb2/TpkA_HFw_hERfUumQUcoH_output.mp3 audio/phonics-quest-3/Unit_04/U04_T3.mp3 433467
+          https://v3b.fal.media/files/b/0ab58cb2/rUfEO19tGDutx62FuqIiB_output.mp3 audio/phonics-quest-3/Unit_04/U04_T4.mp3 924987
+          https://v3b.fal.media/files/b/0ab58cb2/hQMdg9QKZ4YN_J1X_AWwv_output.mp3 audio/phonics-quest-3/Unit_05/U05_T1.mp3 653314
+          https://v3b.fal.media/files/b/0ab58cb2/UhHCqlJEt88wElepWAXKR_output.mp3 audio/phonics-quest-3/Unit_05/U05_T2.mp3 644537
+          https://v3b.fal.media/files/b/0ab58cb2/DLaolTn5bX-XndNy50dL-_output.mp3 audio/phonics-quest-3/Unit_05/U05_T3.mp3 444752
+          https://v3b.fal.media/files/b/0ab58cb2/xHmUrV4aR0EWLublIkNOu_output.mp3 audio/phonics-quest-3/Unit_05/U05_T4.mp3 403792
+          https://v3b.fal.media/files/b/0ab58cb2/0BTM8SwjXlypV9YUeOABG_output.mp3 audio/phonics-quest-3/Unit_06/U06_T1.mp3 599815
+          https://v3b.fal.media/files/b/0ab58cb2/kYT5yqF_6KIKbDSni3mMR_output.mp3 audio/phonics-quest-3/Unit_06/U06_T2.mp3 583097
+          https://v3b.fal.media/files/b/0ab58cb2/S8vBptIqm_6zsacMvuCju_output.mp3 audio/phonics-quest-3/Unit_06/U06_T3.mp3 437229
+          https://v3b.fal.media/files/b/0ab58cb2/_AGkiCiqbo2yQv21Uf0NL_output.mp3 audio/phonics-quest-3/Unit_06/U06_T4.mp3 412987
+          https://v3b.fal.media/files/b/0ab58cb3/Rqw1gHf4GL_vzd2Dzea7p_output.mp3 audio/phonics-quest-3/Unit_07/U07_T1.mp3 643283
+          https://v3b.fal.media/files/b/0ab58cb2/DBmDC8dPnnW-Pz5lYq1xf_output.mp3 audio/phonics-quest-3/Unit_07/U07_T2.mp3 643283
+          https://v3b.fal.media/files/b/0ab58cb2/svze43gNrYw48urcsVZ9x_output.mp3 audio/phonics-quest-3/Unit_07/U07_T3.mp3 449768
+          https://v3b.fal.media/files/b/0ab58cb3/XRaFehy_Ac9UCevK3onUV_output.mp3 audio/phonics-quest-3/Unit_07/U07_T4.mp3 1119338
+          https://v3b.fal.media/files/b/0ab58cb5/3vr57cycc8zrl5ATRopep_output.mp3 audio/phonics-quest-3/Unit_08/U08_T1.mp3 630326
+          https://v3b.fal.media/files/b/0ab58cb5/gJtmBALqiOzEwN5COzo0N_output.mp3 audio/phonics-quest-3/Unit_08/U08_T2.mp3 578081
+          https://v3b.fal.media/files/b/0ab58cb5/zr6qnVva1fR0Q5XfiJtrG_output.mp3 audio/phonics-quest-3/Unit_08/U08_T3.mp3 444752
+          https://v3b.fal.media/files/b/0ab58cb5/IohXK6IfLXJvWya32l6XN_output.mp3 audio/phonics-quest-3/Unit_08/U08_T4.mp3 421764
+          https://v3b.fal.media/files/b/0ab58cb5/O6CQq5aOjHAWetLBUwOyy_output.mp3 audio/phonics-quest-3/Unit_09/U09_T1.mp3 570140
+          https://v3b.fal.media/files/b/0ab58cb5/1wcVmr9K0mJllnb4O5mQ__output.mp3 audio/phonics-quest-3/Unit_09/U09_T2.mp3 629072
+          https://v3b.fal.media/files/b/0ab58cb5/IhoCHCKrXOU_7XTdpDMKr_output.mp3 audio/phonics-quest-3/Unit_09/U09_T3.mp3 429288
+          https://v3b.fal.media/files/b/0ab58cb5/tn6xu3uasYs9caLxl-C3l_output.mp3 audio/phonics-quest-3/Unit_09/U09_T4.mp3 433467
+          https://v3b.fal.media/files/b/0ab58cb6/-PD14qOpebB7IigJAXjQg_output.mp3 audio/phonics-quest-3/Unit_10/U10_T1.mp3 573901
+          https://v3b.fal.media/files/b/0ab58cb6/Ih5UvzFiPNG7TXmuZHG19_output.mp3 audio/phonics-quest-3/Unit_10/U10_T2.mp3 596053
+          https://v3b.fal.media/files/b/0ab58cb6/w8XvqvkbATH1g4nUvkNTF_output.mp3 audio/phonics-quest-3/Unit_10/U10_T3.mp3 411733
+          https://v3b.fal.media/files/b/0ab58cb6/UgvFDFv5mcgDxkyyCxAGr_output.mp3 audio/phonics-quest-3/Unit_10/U10_T4.mp3 907015
+          https://v3b.fal.media/files/b/0ab58cb6/KgH1UAZb1WeD7jN7WZzb1_output.mp3 audio/phonics-quest-3/Unit_11/U11_T1.mp3 571394
+          https://v3b.fal.media/files/b/0ab58cb6/MP8nNylwEChIUscsrA9oG_output.mp3 audio/phonics-quest-3/Unit_11/U11_T2.mp3 638267
+          https://v3b.fal.media/files/b/0ab58cb6/VmzGCKdzejAnUXSDnWQtx_output.mp3 audio/phonics-quest-3/Unit_11/U11_T3.mp3 407554
+          https://v3b.fal.media/files/b/0ab58cb5/zNmTcPBparBNYEhAsd716_output.mp3 audio/phonics-quest-3/Unit_11/U11_T4.mp3 420510
+          https://v3b.fal.media/files/b/0ab58cb6/RRjI3XAO2rXU9h0LJD1LU_output.mp3 audio/phonics-quest-3/Unit_12/U12_T1.mp3 561363
+          https://v3b.fal.media/files/b/0ab58cb6/cN0BHjtZi4ncD0ppaP-JE_output.mp3 audio/phonics-quest-3/Unit_12/U12_T2.mp3 549660
+          https://v3b.fal.media/files/b/0ab58cb6/IInQWiF3nNjLsj7CTiGVi_output.mp3 audio/phonics-quest-3/Unit_12/U12_T3.mp3 438483
+          https://v3b.fal.media/files/b/0ab58cb6/Qf62biMOZ_W-ZBW9KhrtB_output.mp3 audio/phonics-quest-3/Unit_12/U12_T4.mp3 414241
+          https://v3b.fal.media/files/b/0ab58cb7/QVOGtdkM_g0N2KHcpU54b_output.mp3 audio/phonics-quest-3/Unit_13/U13_T1.mp3 607338
+          https://v3b.fal.media/files/b/0ab58cb6/iQd8CRLfQA-99jDelhUYF_output.mp3 audio/phonics-quest-3/Unit_13/U13_T2.mp3 579335
+          https://v3b.fal.media/files/b/0ab58cb6/0yZYhmF8nXxDdioi1hQe2_output.mp3 audio/phonics-quest-3/Unit_13/U13_T3.mp3 402538
+          https://v3b.fal.media/files/b/0ab58cb7/VLoYIBf83dkT5FJI-wx-w_output.mp3 audio/phonics-quest-3/Unit_13/U13_T4.mp3 1059152
+          https://v3b.fal.media/files/b/0ab58cb7/xv3V2Thw9CxL6hUjl4b6H_output.mp3 audio/phonics-quest-3/Unit_14/U14_T1.mp3 620295
+          https://v3b.fal.media/files/b/0ab58cb7/TqoWDnfNgzdOztiWxdsOx_output.mp3 audio/phonics-quest-3/Unit_14/U14_T2.mp3 635341
+          https://v3b.fal.media/files/b/0ab58cb7/mGNgUvx4GQfTegZtC4EJv_output.mp3 audio/phonics-quest-3/Unit_14/U14_T3.mp3 449768
+          https://v3b.fal.media/files/b/0ab58cb7/jC4YEXC52nycOBTVwxM3Y_output.mp3 audio/phonics-quest-3/Unit_14/U14_T4.mp3 764909
+          https://v3b.fal.media/files/b/0ab58cb7/fDZCN_kPWXCgO53kBdhYj_output.mp3 audio/phonics-quest-3/Unit_15/U15_T1.mp3 764909
+          https://v3b.fal.media/files/b/0ab58cb7/IuoudYbuHL8C20EPwWEGS_output.mp3 audio/phonics-quest-3/Unit_15/U15_T2.mp3 761147
+          https://v3b.fal.media/files/b/0ab58cb7/IjJYdoXUbgPSvc2VXJyPr_output.mp3 audio/phonics-quest-3/Unit_15/U15_T3.mp3 411733
+          https://v3b.fal.media/files/b/0ab58cb6/fiwBZL6jmP-ESXnP4Mbdl_output.mp3 audio/phonics-quest-3/Unit_15/U15_T4.mp3 463978
+          EOF
+          while read -r url path bytes; do
+            mkdir -p "$(dirname "$path")"
+            curl -fL --retry 2 --max-time 60 "$url" -o "$path"
+            test "$(wc -c < "$path")" -eq "$bytes"
+          done < manifest.txt
+          test "$(find audio -name '*.mp3' | wc -l)" -eq 60
+      - name: Publish downloadable archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: Phonics_Quest3_Premium_Audio_60
+          path: audio/
+          if-no-files-found: error
+          retention-days: 30
