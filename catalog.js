@@ -12,22 +12,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_01/U01_T1.mp3"
+            "file": "Unit_01/U01_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_01/U01_T2.mp3"
+            "file": "Unit_01/U01_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_01/U01_T3.mp3"
+            "file": "Unit_01/U01_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_01/U01_T4.mp3"
+            "file": "Unit_01/U01_T4.mp3"
           }
         ]
       },
@@ -39,22 +39,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_02/U02_T1.mp3"
+            "file": "Unit_02/U02_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_02/U02_T2.mp3"
+            "file": "Unit_02/U02_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_02/U02_T3.mp3"
+            "file": "Unit_02/U02_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_02/U02_T4.mp3"
+            "file": "Unit_02/U02_T4.mp3"
           }
         ]
       },
@@ -66,22 +66,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_03/U03_T1.mp3"
+            "file": "Unit_03/U03_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_03/U03_T2.mp3"
+            "file": "Unit_03/U03_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_03/U03_T3.mp3"
+            "file": "Unit_03/U03_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_03/U03_T4.mp3"
+            "file": "Unit_03/U03_T4.mp3"
           }
         ]
       },
@@ -93,22 +93,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_04/U04_T1.mp3"
+            "file": "Unit_04/U04_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_04/U04_T2.mp3"
+            "file": "Unit_04/U04_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_04/U04_T3.mp3"
+            "file": "Unit_04/U04_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find the Way",
-            "file": "audio/phonics-quest-3/Unit_04/U04_T4.mp3"
+            "file": "Unit_04/U04_T4.mp3"
           }
         ]
       },
@@ -120,22 +120,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_05/U05_T1.mp3"
+            "file": "Unit_05/U05_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_05/U05_T2.mp3"
+            "file": "Unit_05/U05_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_05/U05_T3.mp3"
+            "file": "Unit_05/U05_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_05/U05_T4.mp3"
+            "file": "Unit_05/U05_T4.mp3"
           }
         ]
       },
@@ -147,22 +147,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_06/U06_T1.mp3"
+            "file": "Unit_06/U06_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_06/U06_T2.mp3"
+            "file": "Unit_06/U06_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_06/U06_T3.mp3"
+            "file": "Unit_06/U06_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_06/U06_T4.mp3"
+            "file": "Unit_06/U06_T4.mp3"
           }
         ]
       },
@@ -174,22 +174,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_07/U07_T1.mp3"
+            "file": "Unit_07/U07_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_07/U07_T2.mp3"
+            "file": "Unit_07/U07_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_07/U07_T3.mp3"
+            "file": "Unit_07/U07_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find the Way",
-            "file": "audio/phonics-quest-3/Unit_07/U07_T4.mp3"
+            "file": "Unit_07/U07_T4.mp3"
           }
         ]
       },
@@ -201,22 +201,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_08/U08_T1.mp3"
+            "file": "Unit_08/U08_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_08/U08_T2.mp3"
+            "file": "Unit_08/U08_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_08/U08_T3.mp3"
+            "file": "Unit_08/U08_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_08/U08_T4.mp3"
+            "file": "Unit_08/U08_T4.mp3"
           }
         ]
       },
@@ -228,22 +228,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_09/U09_T1.mp3"
+            "file": "Unit_09/U09_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_09/U09_T2.mp3"
+            "file": "Unit_09/U09_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_09/U09_T3.mp3"
+            "file": "Unit_09/U09_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_09/U09_T4.mp3"
+            "file": "Unit_09/U09_T4.mp3"
           }
         ]
       },
@@ -255,22 +255,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_10/U10_T1.mp3"
+            "file": "Unit_10/U10_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_10/U10_T2.mp3"
+            "file": "Unit_10/U10_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_10/U10_T3.mp3"
+            "file": "Unit_10/U10_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find the Way",
-            "file": "audio/phonics-quest-3/Unit_10/U10_T4.mp3"
+            "file": "Unit_10/U10_T4.mp3"
           }
         ]
       },
@@ -282,22 +282,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_11/U11_T1.mp3"
+            "file": "Unit_11/U11_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_11/U11_T2.mp3"
+            "file": "Unit_11/U11_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_11/U11_T3.mp3"
+            "file": "Unit_11/U11_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_11/U11_T4.mp3"
+            "file": "Unit_11/U11_T4.mp3"
           }
         ]
       },
@@ -309,22 +309,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_12/U12_T1.mp3"
+            "file": "Unit_12/U12_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_12/U12_T2.mp3"
+            "file": "Unit_12/U12_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_12/U12_T3.mp3"
+            "file": "Unit_12/U12_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_12/U12_T4.mp3"
+            "file": "Unit_12/U12_T4.mp3"
           }
         ]
       },
@@ -336,22 +336,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_13/U13_T1.mp3"
+            "file": "Unit_13/U13_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_13/U13_T2.mp3"
+            "file": "Unit_13/U13_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_13/U13_T3.mp3"
+            "file": "Unit_13/U13_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find the Way",
-            "file": "audio/phonics-quest-3/Unit_13/U13_T4.mp3"
+            "file": "Unit_13/U13_T4.mp3"
           }
         ]
       },
@@ -363,22 +363,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_14/U14_T1.mp3"
+            "file": "Unit_14/U14_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_14/U14_T2.mp3"
+            "file": "Unit_14/U14_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_14/U14_T3.mp3"
+            "file": "Unit_14/U14_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find the Way",
-            "file": "audio/phonics-quest-3/Unit_14/U14_T4.mp3"
+            "file": "Unit_14/U14_T4.mp3"
           }
         ]
       },
@@ -390,22 +390,22 @@ window.BOOKS = [
           {
             "number": 1,
             "title": "Listen & Repeat",
-            "file": "audio/phonics-quest-3/Unit_15/U15_T1.mp3"
+            "file": "Unit_15/U15_T1.mp3"
           },
           {
             "number": 2,
             "title": "Listen & Choose",
-            "file": "audio/phonics-quest-3/Unit_15/U15_T2.mp3"
+            "file": "Unit_15/U15_T2.mp3"
           },
           {
             "number": 3,
             "title": "Listen & Build",
-            "file": "audio/phonics-quest-3/Unit_15/U15_T3.mp3"
+            "file": "Unit_15/U15_T3.mp3"
           },
           {
             "number": 4,
             "title": "Listen & Find",
-            "file": "audio/phonics-quest-3/Unit_15/U15_T4.mp3"
+            "file": "Unit_15/U15_T4.mp3"
           }
         ]
       }
