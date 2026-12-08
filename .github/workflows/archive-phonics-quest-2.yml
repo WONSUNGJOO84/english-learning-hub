@@ -1,0 +1,44 @@
+name: Archive Phonics Quest 2 audio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-phonics-quest-2.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate all 60 audio tracks
+        run: |
+          python - <<'PY'
+          import json, pathlib, urllib.request, concurrent.futures
+          rows=json.load(open('audio/phonics-quest-2/manifest.json'))
+          assert len(rows)==60 and len({(r['unit'],r['track']) for r in rows})==60
+          def download(r):
+              p=pathlib.Path(r['path'])
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if p.exists() and p.stat().st_size==r['size']:
+                  return
+              with urllib.request.urlopen(r['url'],timeout=90) as f:
+                  data=f.read()
+              assert len(data)==r['size'],str(p)
+              p.write_bytes(data)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              list(pool.map(download,rows))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Phonics-Quest-2-Rachel-60-MP3
+          path: audio/phonics-quest-2
+      - name: Preserve tracks in repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/phonics-quest-2
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive Phonics Quest 2 audio files"
+            git push
+          fi
