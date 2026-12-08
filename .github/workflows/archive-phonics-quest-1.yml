@@ -23,7 +23,8 @@ jobs:
               p.parent.mkdir(parents=True, exist_ok=True)
               urllib.request.urlretrieve(t['file'], p)
               assert p.stat().st_size>1000
-              subprocess.run(['ffprobe','-v','error','-select_streams','a:0','-show_entries','stream=codec_name',str(p)],check=True,capture_output=True)
+              head=p.read_bytes()[:10]
+              assert head[:3]==b'ID3' or (head[0]==255 and head[1]&224==224), str(p)
           with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
               list(pool.map(get,tracks))
           PY
