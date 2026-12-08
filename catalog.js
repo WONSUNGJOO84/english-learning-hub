@@ -882,5 +882,477 @@ window.BOOKS = [
         ]
       }
     ]
+  },
+  {
+    "id": "phonics-quest-1",
+    "title": "Phonics Quest 1",
+    "subtitle": "파닉스 Fun 1 · V6",
+    "units": [
+      {
+        "number": 1,
+        "title": "The First Quest",
+        "sound": "Short vowels: a, e",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/ilLeBVR7o8i95Vms8ifVe_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_01/U01_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/8KwwnaM0Rzz3lTi3l0Xfa_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_01/U01_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/quoNH8RfKK5mxq-ptp3iB_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_01/U01_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/7xHRpTF5xtA6gxdForfMn_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_01/U01_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Ice Island",
+        "sound": "i, o",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/Ba7nHYPXnX4bVwiU6402I_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_02/U02_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/a7spxYsMZ3OMs8y755blo_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_02/U02_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/gMJiy49AhdWa81qAM8_yI_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_02/U02_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/tcv2MrjYx0_-PBz40ayH5_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_02/U02_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Umbrella Valley",
+        "sound": "u / vowel review",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/j95k5J0rQ9uWyrsZsS2Y4_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_03/U03_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/iFwGyadJyVw0w6Yl4vixA_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_03/U03_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/t52QCFiyone0K5GOIlDfw_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_03/U03_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/JoI7lt9qCmfN_OC0z2dUT_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_03/U03_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Backpack Base",
+        "sound": "b, p",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/VQ3HXDfN8nASt9B82YG6p_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_04/U04_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/ZBWEZIpuB230VENvCpBpR_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_04/U04_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/cmzWpWlH_sTWa5aKsPRaE_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_04/U04_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a002/WWLN33y43VYUjphQP9aIc_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_04/U04_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Crystal Cave",
+        "sound": "c/k, g",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/qJSjovHR0KShcqFZt1CbK_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_05/U05_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/AaP5V7sUMW5m7faReSGl1_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_05/U05_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/DMidtoQreMyxytdZI9BBO_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_05/U05_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/Pz8ihjaiMtJKJHL3gjMcC_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_05/U05_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Dot Desert",
+        "sound": "t, d",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/ZDgtopyKlhgNE40AzLfjz_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_06/U06_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/pefTQzygnjdzHl2el30o9_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_06/U06_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/E0XtA35AXVbsWTqitD3T__output.mp3",
+            "local": "audio/phonics-quest-1/Unit_06/U06_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/6slVqlE2Y85CnDdaZgCCu_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_06/U06_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Moon Village",
+        "sound": "m, n",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/2wwagQWOwLjmKj6Hvrj3Q_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_07/U07_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/lHX3PhEleKoacs64dYfWA_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_07/U07_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/l2dZ8Gyfpr46h7xh_qHB2_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_07/U07_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/4L_MCKy4cwePrO2j6Ta6E_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_07/U07_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Forest Ride",
+        "sound": "f, v",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/Z_GwH0a-j6V9fgmFr68Ub_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_08/U08_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a004/Ncj3qQZOI96XVVtYVMBe0_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_08/U08_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/K_XjeeIXOq3Ner6N8mKQI_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_08/U08_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a003/Vo5SpPFKpq7PuesT0bxZI_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_08/U08_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "The First Boss",
+        "sound": "b–v review",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/aYgT0RE-Azrh7Y-HPIM--_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_09/U09_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/a2DkJY-SAqkfmoT6d47jE_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_09/U09_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/-U12LyvUuSn_zh_JwKsWv_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_09/U09_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/Licn09CU-QM9EO3aFVvYm_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_09/U09_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Sunny City",
+        "sound": "s, z",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/v-K8lv7p4iIH1eYYJDH8r_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_10/U10_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/dj9dYc2nf48UdJmfnH_yT_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_10/U10_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/KgSCqUIWMWw3X59TG9-eD_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_10/U10_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/hhYqCcbyDe3wgyQWM_8Kp_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_10/U10_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "title": "Rainbow Run",
+        "sound": "l, r",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/yKN-XUgDoC8d-B7ZLadGS_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_11/U11_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/esyiZeQgAWLH-glrUL3O8_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_11/U11_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/LzkGVkYaQQGvr3vRfv061_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_11/U11_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/Q_a3bSVXis8zmvBwTeGmJ_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_11/U11_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "title": "Jet Harbor",
+        "sound": "h, j",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/MMXJ9v59azAOemFcOlBaO_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_12/U12_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/ht92Mi_v3YHIArgmw729a_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_12/U12_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/B132UxedR3LAIUMwiYp8q_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_12/U12_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a005/NtqEst106byHHvmM_5vQA_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_12/U12_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "title": "Windy World",
+        "sound": "w, y",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/ivjeOizExGGgeM4T8R076_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_13/U13_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/JbQ8YG9sWSLJdbxHXhbF3_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_13/U13_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a007/04qEDaGk4mmGKHd8H99L-_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_13/U13_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/BhRKITRkd9eOJvL-I-uFM_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_13/U13_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "title": "Puzzle Castle",
+        "sound": "x, qu",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/qz2yL3QUxIytqxrdprsN-_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_14/U14_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/YXPpSUFDbYs9nLbsYG4Jc_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_14/U14_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/CYMOu1_FIpeWGAuZ7kOO0_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_14/U14_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/vWBEtFiFVX1B4S_R2t2dB_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_14/U14_T4.mp3"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "title": "The Final Quest",
+        "sound": "s–q review",
+        "tracks": [
+          {
+            "number": 1,
+            "title": "Listen & Repeat",
+            "file": "https://v3b.fal.media/files/b/0ab5a007/sMPyuP0hyfu6UnupUea4v_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_15/U15_T1.mp3"
+          },
+          {
+            "number": 2,
+            "title": "Listen & Choose",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/4X1yJ056CP3oczW0ub0WK_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_15/U15_T2.mp3"
+          },
+          {
+            "number": 3,
+            "title": "Listen & Build",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/cBAuj8L8if5-v7Whpk5Rq_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_15/U15_T3.mp3"
+          },
+          {
+            "number": 4,
+            "title": "Listen & Find",
+            "file": "https://v3b.fal.media/files/b/0ab5a006/6TYA4LpHEvHTWfzjfIGYT_output.mp3",
+            "local": "audio/phonics-quest-1/Unit_15/U15_T4.mp3"
+          }
+        ]
+      }
+    ]
   }
 ];
