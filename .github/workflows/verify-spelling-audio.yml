@@ -1,0 +1,73 @@
+name: Verify spelling book direct audio endpoints
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-spelling-audio.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check all 45 direct MP3 URLs
+        shell: bash
+        run: |
+          set -u
+          failures=0
+          while IFS=$'\t' read -r level unit url; do
+            if curl -fsSL --retry 1 --max-time 25 "$url" -o /tmp/check.mp3 && test "$(wc -c < /tmp/check.mp3)" -gt 500 && file /tmp/check.mp3 | grep -Eqi 'audio|mpeg|ID3'; then
+              echo "OK level=$level unit=$unit bytes=$(wc -c < /tmp/check.mp3)"
+            else
+              echo "FAIL level=$level unit=$unit"
+              failures=$((failures+1))
+            fi
+          done <<'URLS'
+          3	1	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_01/U01_T2.mp3
+          3	2	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_02/U02_T2.mp3
+          3	3	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_03/U03_T2.mp3
+          3	4	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_04/U04_T2.mp3
+          3	5	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_05/U05_T2.mp3
+          3	6	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_06/U06_T2.mp3
+          3	7	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_07/U07_T2.mp3
+          3	8	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_08/U08_T2.mp3
+          3	9	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_09/U09_T2.mp3
+          3	10	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_10/U10_T2.mp3
+          3	11	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_11/U11_T2.mp3
+          3	12	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_12/U12_T2.mp3
+          3	13	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_13/U13_T2.mp3
+          3	14	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_14/U14_T2.mp3
+          3	15	https://raw.githubusercontent.com/wonsungjoo84/english-learning-hub/main/Unit_15/U15_T2.mp3
+          2	1	https://v3b.fal.media/files/b/0ab59ccd/y1rdU2JwNJvmn4-EaKKOh_output.mp3
+          2	2	https://v3b.fal.media/files/b/0ab59ccd/A2nSQtR-h9qNoC8lxrzYx_output.mp3
+          2	3	https://v3b.fal.media/files/b/0ab59cd0/ma6727VFeUg7ZRFm30Ehb_output.mp3
+          2	4	https://v3b.fal.media/files/b/0ab59cd0/mUjAiLDsthU_SpI0qytnv_output.mp3
+          2	5	https://v3b.fal.media/files/b/0ab59cd1/H2UGLVCWclHNgZqHsG6Qj_output.mp3
+          2	6	https://v3b.fal.media/files/b/0ab59cd1/60OvM4uII4ugvx6Ze8_-H_output.mp3
+          2	7	https://v3b.fal.media/files/b/0ab59cd1/j3h2YDshQj-k3HP8CehjH_output.mp3
+          2	8	https://v3b.fal.media/files/b/0ab59cd1/Rl13BUe4uOL2hqGccp358_output.mp3
+          2	9	https://v3b.fal.media/files/b/0ab59cd4/pyVuF4pAqTrcNsHorPI2W_output.mp3
+          2	10	https://v3b.fal.media/files/b/0ab59cd2/MZ7irbOYU5ASmyFL7W9g7_output.mp3
+          2	11	https://v3b.fal.media/files/b/0ab59cd2/KjLeIdykhLde3fuHplXhY_output.mp3
+          2	12	https://v3b.fal.media/files/b/0ab59cd3/DBJCPGo-kB5pAxsieD_xK_output.mp3
+          2	13	https://v3b.fal.media/files/b/0ab59cd3/WZTTZcfEhBHugmvQuLigJ_output.mp3
+          2	14	https://v3b.fal.media/files/b/0ab59cd3/Z1WzukdwxauvhP02vaFA2_output.mp3
+          2	15	https://v3b.fal.media/files/b/0ab59cd4/0lTaRBaBQlmIj7ur0LHaG_output.mp3
+          1	1	https://v3b.fal.media/files/b/0ab5a002/quoNH8RfKK5mxq-ptp3iB_output.mp3
+          1	2	https://v3b.fal.media/files/b/0ab5a002/gMJiy49AhdWa81qAM8_yI_output.mp3
+          1	3	https://v3b.fal.media/files/b/0ab5a002/t52QCFiyone0K5GOIlDfw_output.mp3
+          1	4	https://v3b.fal.media/files/b/0ab5a003/cmzWpWlH_sTWa5aKsPRaE_output.mp3
+          1	5	https://v3b.fal.media/files/b/0ab5a003/DMidtoQreMyxytdZI9BBO_output.mp3
+          1	6	https://v3b.fal.media/files/b/0ab5a003/E0XtA35AXVbsWTqitD3T__output.mp3
+          1	7	https://v3b.fal.media/files/b/0ab5a004/l2dZ8Gyfpr46h7xh_qHB2_output.mp3
+          1	8	https://v3b.fal.media/files/b/0ab5a003/K_XjeeIXOq3Ner6N8mKQI_output.mp3
+          1	9	https://v3b.fal.media/files/b/0ab5a005/-U12LyvUuSn_zh_JwKsWv_output.mp3
+          1	10	https://v3b.fal.media/files/b/0ab5a005/KgSCqUIWMWw3X59TG9-eD_output.mp3
+          1	11	https://v3b.fal.media/files/b/0ab5a005/LzkGVkYaQQGvr3vRfv061_output.mp3
+          1	12	https://v3b.fal.media/files/b/0ab5a006/B132UxedR3LAIUMwiYp8q_output.mp3
+          1	13	https://v3b.fal.media/files/b/0ab5a007/04qEDaGk4mmGKHd8H99L-_output.mp3
+          1	14	https://v3b.fal.media/files/b/0ab5a006/CYMOu1_FIpeWGAuZ7kOO0_output.mp3
+          1	15	https://v3b.fal.media/files/b/0ab5a006/cBAuj8L8if5-v7Whpk5Rq_output.mp3
+          URLS
+          echo "Failures: $failures"
+          test "$failures" -eq 0
