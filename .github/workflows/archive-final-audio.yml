@@ -1,0 +1,35 @@
+name: Archive approved final test audio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-final-audio.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the six approved audio files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p audio/final-test
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c181/v3hR8lMT8g2J1ixDZAHEL_speech.mp3' -o audio/final-test/L1_T1.mp3
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c1a0/yzaJlKLkIlYlgRZrZokQc_speech.mp3' -o audio/final-test/L1_T2.mp3
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c1a5/Mc0LalAt_KVMCbwPpOOhX_speech.mp3' -o audio/final-test/L2_T1.mp3
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c1b1/8OF3xbNddKloK8jNh_AIN_speech.mp3' -o audio/final-test/L2_T2.mp3
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c1c4/cNLXAcwBPsccJB0IWaJFg_speech.mp3' -o audio/final-test/L3_T1.mp3
+          curl --fail --location --retry 2 --max-time 90 'https://v3b.fal.media/files/b/0ab5c357/kyhvAkL9QMpGlyMV2KcOx_speech.mp3' -o audio/final-test/L3_T2.mp3
+          for f in audio/final-test/*.mp3; do
+            test "$(wc -c < "$f")" -gt 100000
+            file "$f" | grep -Ei 'audio|mpeg|ID3'
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add audio/final-test/*.mp3
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive six approved final test MP3 files'
+            git push
+          fi
